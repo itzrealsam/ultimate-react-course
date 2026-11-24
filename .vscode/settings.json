@@ -1,0 +1,6 @@
+{
+  "tailwindCSS.experimental.configFile": {
+    "projects/vite-apps/16-fast-react-pizza/tailwind.config.js": "projects/vite-apps/16-fast-react-pizza/**"
+  },
+  "css.lint.unknownAtRules": "ignore"
+}
