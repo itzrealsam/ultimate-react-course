@@ -1,5 +1,5 @@
 function username() {
-  return <div className="text-sm font-semibold">Samuel</div>;
+  return <div className="hidden text-sm font-semibold">Samuel</div>;
 }
 
 export default username;
