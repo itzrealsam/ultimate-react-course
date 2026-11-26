@@ -2,6 +2,7 @@
   "name": "redux-intro",
   "version": "0.1.0",
   "private": true,
+  "homepage": "/ultimate-react-course/projects/create-react-apps/15-redux-intro",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
