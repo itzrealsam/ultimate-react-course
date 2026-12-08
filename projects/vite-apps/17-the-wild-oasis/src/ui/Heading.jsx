@@ -11,7 +11,7 @@ const Heading = styled.h1`
   ${(props) =>
     props.as === "h2" &&
     css`
-      font-size: 30px;
+      font-size: 2rem;
       font-weight: 600;
     `}
 
